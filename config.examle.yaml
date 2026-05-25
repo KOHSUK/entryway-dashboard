@@ -1,0 +1,26 @@
+location:
+  latitude: 35.40
+  longitude: 139.45
+  timezone: "Asia/Tokyo"
+
+weather:
+  cache_ttl_minutes: 30
+
+display:
+  rotation_interval_seconds: 30
+
+trash:
+  schedule:
+    - weekday: 2            # 月曜日（毎週）
+      type: "燃やせるゴミ"
+    - weekday: 5            # 木曜日（毎週）
+      type: "燃やせるゴミ"
+    - weekday: 3            # 水曜日
+      type: "燃やせないゴミ"
+      week_of_month: [1, 3] # 第1・3水曜日
+    - weekday: 2            # 火曜日
+      type: "空きビン・スプレー缶"
+      week_of_month: [2, 4]    # 第4火曜日
+    - weekday: 3            # 水曜日
+      type: "ペットボトル"
+      week_of_month: [4]    # 第4水曜日
